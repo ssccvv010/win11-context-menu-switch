@@ -142,7 +142,13 @@ Windows 解析 COM 组件时**优先读 HKCU**，读到的服务器路径是空�
 
 原理讲解、逐条排错、版本对照表和还原方法：
 
-**https://www.ssccvv.com/archives/47/**
+👉 **[Win11 右键菜单怎么变回 Win10？附工具、命令与还原](https://www.ssccvv.com/archives/47/)**
+
+其他相关教程：
+
+- [Windows 11 安装怎么跳过联网激活](https://www.ssccvv.com/archives/55/)
+- [Windows 11 永久关闭自动更新](https://www.ssccvv.com/archives/30/)
+- [VMware 装 Windows 11 完整教程](https://www.ssccvv.com/archives/1/)
 
 ---
 
